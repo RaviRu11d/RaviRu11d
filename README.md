@@ -30,7 +30,7 @@
 
     </td>
     <td width="32%" align="center" valign="middle">
-      <img width="200" src="./pepe_spacesuit.png" alt="Astronaut Pepe" />
+      <img width="200" src="./Cratered Moonlit Pixel Sky.png" alt="Astronaut Pepe" />
     </td>
   </tr>
 </table>
